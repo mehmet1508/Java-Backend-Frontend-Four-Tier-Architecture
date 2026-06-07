@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.xmlgraphics:batik-script:1.18" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.apache.xmlgraphics" artifactId="batik-script" version="1.18" baseVersion="1.18" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.xmlgraphics/batik-script/1.18/34479b161e0bce23d5e44403c5bda738c08ebf80/batik-script-1.18.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.xmlgraphics/batik-script/1.18/8498db3a756622bfd1beee1c88bdcdebf13538ed/batik-script-1.18-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

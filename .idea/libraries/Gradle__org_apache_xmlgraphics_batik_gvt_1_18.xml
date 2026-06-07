@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.xmlgraphics:batik-gvt:1.18" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.apache.xmlgraphics" artifactId="batik-gvt" version="1.18" baseVersion="1.18" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.xmlgraphics/batik-gvt/1.18/eca7fe784c9272ed75c9fd72ac5b5e7da0681877/batik-gvt-1.18.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.xmlgraphics/batik-gvt/1.18/6da6099267d22fcde4e6b483e20679a8b589b8a0/batik-gvt-1.18-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

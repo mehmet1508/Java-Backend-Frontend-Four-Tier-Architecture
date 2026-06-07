@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.sf.jasperreports:jasperreports:7.0.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.sf.jasperreports" artifactId="jasperreports" version="7.0.2" baseVersion="7.0.2" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.sf.jasperreports/jasperreports/7.0.2/3658410d2ca3468183bf29d99d99beac75a619e5/jasperreports-7.0.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.sf.jasperreports/jasperreports/7.0.2/4c114c258ea5a3c960e9bbe9b84e18ca94afa0c1/jasperreports-7.0.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

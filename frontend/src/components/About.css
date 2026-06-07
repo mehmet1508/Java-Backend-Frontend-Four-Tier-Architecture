@@ -1,0 +1,21 @@
+.about-container {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: #ffffffee;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 16px;
+    font-family: "Segoe UI", sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.about-container h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #000000;
+}
+
+.about-container strong {
+    color: #343a40;
+}
